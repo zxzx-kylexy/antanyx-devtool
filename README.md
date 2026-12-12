@@ -1,7 +1,7 @@
 # Athenyx
 
 <p align="center">
-  <img src="./logo.png" alt="Athenyx Logo" width="180" />
+  <img src="public/logo.png" alt="Athenyx Logo" width="180" />
 </p>
 
 <p align="center">
